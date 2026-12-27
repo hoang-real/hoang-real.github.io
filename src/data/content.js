@@ -63,9 +63,21 @@ const content = {
   "projects": {
     "entries": [
       {
-        "title": "Hyperschedule",
-        "subtitle": "Open Source Contributor · 2023–2025",
-        "description": "Contributed to a full-stack course search platform aggregating data from five university APIs. Built an asynchronous API client and weighted round-robin load balancer, designed PostgreSQL read replicas with asynchronous replication, and wrote a BeautifulSoup scraper with a custom snapshot queue to address periodically missing values.",
+        "title": "Mini Rust Compiler & Machine Simulator",
+        "subtitle": "Independent Project",
+        "description": "Implemented a Rust assembler and disassembler with a table-driven instruction parser, opcode masks, and operand type validation to translate assembly mnemonics into 16-bit machine code and reconstruct human-readable assembly. Wrote an instruction-set simulator with 16 registers and 256 memory words, dispatching arithmetic, stack operations, conditional branches, and subroutine calls while tracking the program counter and checking arithmetic overflow. Built an interactive debugger exposing registers, memory, and program counter, with controlled single-step execution. Coded a headless autograder that cloned simulator state for each input/output test case, capped execution at 100,000 instructions to catch runaway loops, and exported CSV reports distinguishing compilation errors and runtime failures.",
+        "tech": [
+          "Rust",
+          "Assembler",
+          "Instruction Set Simulator",
+          "Debugger"
+        ],
+        "link": null
+      },
+      {
+        "title": "hyperschedule.io",
+        "subtitle": "Individual Contributor",
+        "description": "Built a full-stack course search platform integrating 5 university APIs, used by 6,000 students at Claremont Colleges. Designed a Python scraper with BeautifulSoup and a snapshot queue to backfill missing courses from the school portal. Wrote an asynchronous API client and weighted round-robin load balancer to handle 4,500+ requests/hour on average. Cut primary database load by 60% during peaks by writing PostgreSQL read replicas with asynchronous replication.",
         "tech": [
           "Python",
           "BeautifulSoup",
@@ -73,7 +85,32 @@ const content = {
           "Async APIs",
           "Load Balancing"
         ],
-        "metrics": "Used by 4,163 of 6,000 students; 4,500+ requests/hour; 60% lower primary database load.",
+        "metrics": "Used by 6,000 students; 4,500+ requests/hour; 60% lower primary database load.",
+        "link": null
+      },
+      {
+        "title": "SimKube",
+        "subtitle": "Kubernetes Simulation and Performance Engineering · Independent Project",
+        "description": "Built a Rust-based Kubernetes simulation tool to replay production control plane events, orchestrating simulations through Kubernetes custom resources, controllers, and jobs to evaluate autoscaling without active workloads. Benchmarked Kubernetes autoscaling with Prometheus metrics and SQL on DuckDB, analyzing simulated workload behavior and control-plane CPU and memory usage to identify resource bottlenecks across large-scale simulations.",
+        "tech": [
+          "Rust",
+          "Kubernetes",
+          "Prometheus",
+          "DuckDB"
+        ],
+        "link": null
+      },
+      {
+        "title": "prom2parquet",
+        "subtitle": "Time-Series Data Engineering · Harvey Mudd Applied Computing Group Contributor",
+        "description": "Built a Go telemetry ingestion pipeline that receives Prometheus remote writes, converts labeled time series into Apache Parquet, and persists metric-partitioned files to AWS S3 for efficient downstream SQL-based workloads. Migrated Kubernetes telemetry analysis from Pandas to DuckDB, using SQL queries over hundreds of GB of Parquet data on Amazon S3 to complete large-scale autoscaling analysis in about 10 minutes after Pandas exhausted memory.",
+        "tech": [
+          "Go",
+          "Prometheus",
+          "Apache Parquet",
+          "AWS S3",
+          "DuckDB"
+        ],
         "link": null
       },
       {
