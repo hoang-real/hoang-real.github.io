@@ -89,6 +89,31 @@ const content = {
         "link": null
       },
       {
+        "title": "SimKube",
+        "subtitle": "Kubernetes Simulation and Performance Engineering · Independent Project",
+        "description": "Built a Rust-based Kubernetes simulation tool to replay production control plane events, orchestrating simulations through Kubernetes custom resources, controllers, and jobs to evaluate autoscaling without active workloads. Benchmarked Kubernetes autoscaling with Prometheus metrics and SQL on DuckDB, analyzing simulated workload behavior and control-plane CPU and memory usage to identify resource bottlenecks across large-scale simulations.",
+        "tech": [
+          "Rust",
+          "Kubernetes",
+          "Prometheus",
+          "DuckDB"
+        ],
+        "link": null
+      },
+      {
+        "title": "prom2parquet",
+        "subtitle": "Time-Series Data Engineering · Harvey Mudd Applied Computing Group Contributor",
+        "description": "Built a Go telemetry ingestion pipeline that receives Prometheus remote writes, converts labeled time series into Apache Parquet, and persists metric-partitioned files to AWS S3 for efficient downstream SQL-based workloads. Migrated Kubernetes telemetry analysis from Pandas to DuckDB, using SQL queries over hundreds of GB of Parquet data on Amazon S3 to complete large-scale autoscaling analysis in about 10 minutes after Pandas exhausted memory.",
+        "tech": [
+          "Go",
+          "Prometheus",
+          "Apache Parquet",
+          "AWS S3",
+          "DuckDB"
+        ],
+        "link": null
+      },
+      {
         "title": "RAG Law Partner",
         "subtitle": "Independent Project · 2025",
         "description": "Built a retrieval-augmented legal assistant using the OpenAI API and a vector database for semantic search over 10,000+ law documents. Added user-rating feedback to refine retrieval and ranking, and optimized chunking with sliding windows and semantic boundaries to preserve legal context.",
