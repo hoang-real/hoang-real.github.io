@@ -63,6 +63,18 @@ const content = {
   "projects": {
     "entries": [
       {
+        "title": "Mini Rust Compiler & Machine Simulator",
+        "subtitle": "Independent Project",
+        "description": "Implemented a Rust assembler and disassembler with a table-driven instruction parser, opcode masks, and operand type validation to translate assembly mnemonics into 16-bit machine code and reconstruct human-readable assembly. Wrote an instruction-set simulator with 16 registers and 256 memory words, dispatching arithmetic, stack operations, conditional branches, and subroutine calls while tracking the program counter and checking arithmetic overflow. Built an interactive debugger exposing registers, memory, and program counter, with controlled single-step execution. Coded a headless autograder that cloned simulator state for each input/output test case, capped execution at 100,000 instructions to catch runaway loops, and exported CSV reports distinguishing compilation errors and runtime failures.",
+        "tech": [
+          "Rust",
+          "Assembler",
+          "Instruction Set Simulator",
+          "Debugger"
+        ],
+        "link": null
+      },
+      {
         "title": "hyperschedule.io",
         "subtitle": "Individual Contributor",
         "description": "Built a full-stack course search platform integrating 5 university APIs, used by 6,000 students at Claremont Colleges. Designed a Python scraper with BeautifulSoup and a snapshot queue to backfill missing courses from the school portal. Wrote an asynchronous API client and weighted round-robin load balancer to handle 4,500+ requests/hour on average. Cut primary database load by 60% during peaks by writing PostgreSQL read replicas with asynchronous replication.",
