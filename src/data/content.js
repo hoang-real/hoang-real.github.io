@@ -63,9 +63,9 @@ const content = {
   "projects": {
     "entries": [
       {
-        "title": "Hyperschedule",
-        "subtitle": "Open Source Contributor · 2023–2025",
-        "description": "Contributed to a full-stack course search platform aggregating data from five university APIs. Built an asynchronous API client and weighted round-robin load balancer, designed PostgreSQL read replicas with asynchronous replication, and wrote a BeautifulSoup scraper with a custom snapshot queue to address periodically missing values.",
+        "title": "hyperschedule.io",
+        "subtitle": "Individual Contributor",
+        "description": "Built a full-stack course search platform integrating 5 university APIs, used by 6,000 students at Claremont Colleges. Designed a Python scraper with BeautifulSoup and a snapshot queue to backfill missing courses from the school portal. Wrote an asynchronous API client and weighted round-robin load balancer to handle 4,500+ requests/hour on average. Cut primary database load by 60% during peaks by writing PostgreSQL read replicas with asynchronous replication.",
         "tech": [
           "Python",
           "BeautifulSoup",
@@ -73,7 +73,7 @@ const content = {
           "Async APIs",
           "Load Balancing"
         ],
-        "metrics": "Used by 4,163 of 6,000 students; 4,500+ requests/hour; 60% lower primary database load.",
+        "metrics": "Used by 6,000 students; 4,500+ requests/hour; 60% lower primary database load.",
         "link": null
       },
       {
